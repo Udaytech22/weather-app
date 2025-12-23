@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.10/css/weather-icons.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="search-box">
+            <input type="text" id="location-input" placeholder="Enter city name" spellcheck="false">
+            <button id="search-btn"><i class="wi wi-day-sunny"></i></button>
+        </div>
+        
+        <div class="weather-box">
+            <div class="weather-icon">
+                <i class="wi wi-day-sunny"></i>
+            </div>
+            <div class="temperature">
+                <span id="temp">0</span>
+                <span class="unit">°C</span>
+            </div>
+            <div class="description">
+                <span id="weather-desc">Clear Sky</span>
+            </div>
+            <div class="location" id="location">City, Country</div>
+            
+            <div class="weather-details">
+                <div class="humidity">
+                    <i class="wi wi-humidity"></i>
+                    <div class="text">
+                        <span id="humidity">0%</span>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="wind">
+                    <i class="wi wi-strong-wind"></i>
+                    <div class="text">
+                        <span id="wind-speed">0 km/h</span>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
